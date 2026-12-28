@@ -67,7 +67,7 @@
 
 ### 3.1 Fork 仓库
 
-打开 `https://github.com/woshiwenjunjie/CSUFT_auto_check_in`，点击右上角 **Fork** → **Create fork**。
+打开 `https://github.com/woshiwenjunjie/csuf-auto-check-in`，点击右上角 **Fork** → **Create fork**。
 
 > ⚠️ 建议 Fork 后设为 **私有仓库**（Settings → General → Danger Zone → Change visibility → Make private），保护你的凭据。
 
@@ -283,11 +283,11 @@ run: bash scripts/auto_checkin.sh --offset 0.0001
 
 ### 同步上游更新
 
-当原始仓库（woshiwenjunjie/CSUFT_auto_check_in）有更新时：
+当原始仓库（woshiwenjunjie/csuf-auto-check-in）有更新时：
 
 ```bash
 # 本地添加 upstream 远程
-git remote add upstream https://github.com/woshiwenjunjie/CSUFT_auto_check_in.git
+git remote add upstream https://github.com/woshiwenjunjie/csuf-auto-check-in.git
 
 # 拉取并合并
 git fetch upstream

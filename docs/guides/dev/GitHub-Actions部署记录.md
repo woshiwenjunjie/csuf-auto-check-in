@@ -1,6 +1,6 @@
 # GitHub Actions 自动打卡部署记录
 
-> 日期：2026-06-08 | 仓库：woshiwenjunjie/CSUFT_auto_check_in
+> 日期：2026-06-08 | 仓库：woshiwenjunjie/csuf-auto-check-in
 
 ---
 

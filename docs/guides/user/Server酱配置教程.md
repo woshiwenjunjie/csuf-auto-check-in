@@ -68,7 +68,7 @@ SCT123456789ABCDEFabcdef1234567890abcdef  ← 示例格式，实际值完全不�
 ### 步骤 1：打开仓库 Secrets 页面
 
 ```
-https://github.com/你的用户名/CSUFT_auto_check_in/settings/secrets/actions
+https://github.com/你的用户名/csuf-auto-check-in/settings/secrets/actions
 ```
 
 或手动导航：仓库主页 → Settings → Secrets and variables → Actions
